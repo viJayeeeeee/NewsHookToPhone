@@ -1769,5 +1769,26 @@
     "category_name": "新闻·资讯",
     "failed_at": "2026-11-29T19:23:01",
     "reason": "获取失败（已重试 3 次）"
+  },
+  {
+    "platform_type": "36kr",
+    "platform_name": "36氪",
+    "category_name": "行业·商业",
+    "failed_at": "2026-11-30T01:25:47",
+    "reason": "获取失败（已重试 3 次）"
+  },
+  {
+    "platform_type": "huxiu",
+    "platform_name": "虎嗅",
+    "category_name": "行业·商业",
+    "failed_at": "2026-11-30T01:25:57",
+    "reason": "获取失败（已重试 3 次）"
+  },
+  {
+    "platform_type": "guokr",
+    "platform_name": "果壳",
+    "category_name": "行业·商业",
+    "failed_at": "2026-11-30T01:26:05",
+    "reason": "获取失败（已重试 3 次）"
   }
 ]
