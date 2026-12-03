@@ -1,34 +1,84 @@
 {
-  "update_time": "2026-11-26T05:37:27",
+  "update_time": "2026-12-03T10:56:34",
   "items": [
     {
-      "title": "降温",
-      "url": "https://music.163.com/#/song?id=3453304463",
+      "title": "海屿你",
+      "url": "https://music.163.com/#/song?id=1973665667",
       "last_hot_value": "热度:0",
-      "first_seen_at": "2026-11-26T05:37:27",
-      "last_seen_at": "2026-11-26T05:37:27",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
       "consecutive_count": 1,
       "peak_rank": 1,
       "is_new": true
     },
     {
-      "title": "还是会想你",
-      "url": "https://music.163.com/#/song?id=1827600686",
+      "title": "我不难过",
+      "url": "https://music.163.com/#/song?id=287398",
       "last_hot_value": "热度:0",
-      "first_seen_at": "2026-11-26T05:37:27",
-      "last_seen_at": "2026-11-26T05:37:27",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
+      "consecutive_count": 1,
+      "peak_rank": 2,
+      "is_new": true
+    },
+    {
+      "title": "99",
+      "url": "https://music.163.com/#/song?id=2741144144",
+      "last_hot_value": "热度:0",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
+      "consecutive_count": 1,
+      "peak_rank": 4,
+      "is_new": true
+    },
+    {
+      "title": "愿与愁",
+      "url": "https://music.163.com/#/song?id=2041026502",
+      "last_hot_value": "热度:0",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
+      "consecutive_count": 1,
+      "peak_rank": 5,
+      "is_new": true
+    },
+    {
+      "title": "红",
+      "url": "https://music.163.com/#/song?id=1918576268",
+      "last_hot_value": "热度:0",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
       "consecutive_count": 1,
       "peak_rank": 6,
       "is_new": true
     },
     {
-      "title": "연애의 조건 (LOVE OPTIONS)",
-      "url": "https://music.163.com/#/song?id=27867073",
+      "title": "天龙八部之宿敌",
+      "url": "https://music.163.com/#/song?id=167691",
       "last_hot_value": "热度:0",
-      "first_seen_at": "2026-11-26T05:37:27",
-      "last_seen_at": "2026-11-26T05:37:27",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
+      "consecutive_count": 1,
+      "peak_rank": 7,
+      "is_new": true
+    },
+    {
+      "title": "恋人",
+      "url": "https://music.163.com/#/song?id=2600493765",
+      "last_hot_value": "热度:0",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
       "consecutive_count": 1,
       "peak_rank": 9,
+      "is_new": true
+    },
+    {
+      "title": "time machine (feat. aren park)",
+      "url": "https://music.163.com/#/song?id=1379918404",
+      "last_hot_value": "热度:0",
+      "first_seen_at": "2026-12-03T10:56:34",
+      "last_seen_at": "2026-12-03T10:56:34",
+      "consecutive_count": 1,
+      "peak_rank": 10,
       "is_new": true
     }
   ]
