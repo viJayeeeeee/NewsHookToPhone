@@ -1,95 +1,105 @@
 {
-  "update_time": "2026-12-03T10:56:40",
+  "update_time": "2026-12-14T16:47:36",
   "items": [
     {
-      "title": "M3.0 云南西双版纳州景洪市",
+      "title": "M3.0 宁夏固原市西吉县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
       "last_hot_value": "3.0级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 1,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M3.1 青海玉树州囊谦县",
+      "title": "M3.0 西藏那曲市巴青县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "3.1级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "last_hot_value": "3.0级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 2,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M3.0 新疆阿克苏地区库车市",
+      "title": "M5.8 甘肃白银市会宁县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "3.0级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "last_hot_value": "5.8级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 3,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M3.0 重庆涪陵区",
+      "title": "M3.3 山东济宁市邹城市",
+      "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
+      "last_hot_value": "3.3级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
+      "peak_rank": 4,
+      "is_new": false
+    },
+    {
+      "title": "M2.2 河北唐山市路北区",
+      "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
+      "last_hot_value": "2.2级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
+      "peak_rank": 5,
+      "is_new": false
+    },
+    {
+      "title": "M3.0 山东淄博市高青县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
       "last_hot_value": "3.0级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
-      "peak_rank": 4,
-      "is_new": true
-    },
-    {
-      "title": "M3.1 新疆阿克苏地区库车市",
-      "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "3.1级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 6,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M6.8 墨西哥",
-      "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "6.8级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
-      "peak_rank": 7,
-      "is_new": true
-    },
-    {
-      "title": "M3.4 四川宜宾市长宁县",
+      "title": "M3.4 新疆阿克苏地区沙雅县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
       "last_hot_value": "3.4级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
+      "peak_rank": 7,
+      "is_new": false
+    },
+    {
+      "title": "M3.3 新疆巴音郭楞州若羌县",
+      "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
+      "last_hot_value": "3.3级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M7.4 拉特群岛",
+      "title": "M3.2 贵州毕节市威宁县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "7.4级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "last_hot_value": "3.2级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "M4.4 新疆喀什地区塔什库尔干县",
+      "title": "M3.6 云南楚雄州武定县",
       "url": "https://www.cenc.ac.cn/earthquake-manage-publish-web/search",
-      "last_hot_value": "4.4级",
-      "first_seen_at": "2026-12-03T10:56:40",
-      "last_seen_at": "2026-12-03T10:56:40",
-      "consecutive_count": 1,
+      "last_hot_value": "3.6级",
+      "first_seen_at": "2026-12-14T16:45:10",
+      "last_seen_at": "2026-12-14T16:47:36",
+      "consecutive_count": 4,
       "peak_rank": 10,
-      "is_new": true
+      "is_new": false
     }
   ]
 }

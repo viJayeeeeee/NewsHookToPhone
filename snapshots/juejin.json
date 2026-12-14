@@ -1,105 +1,105 @@
 {
-  "update_time": "2026-12-03T10:56:51",
+  "update_time": "2026-12-14T16:47:51",
   "items": [
     {
-      "title": "前端转行干能干什么？我转行试了下（被迫）",
-      "url": "https://juejin.cn/post/7714118505072017408",
-      "last_hot_value": "热度:3411",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+      "url": "https://juejin.cn/post/7717966830875017266",
+      "last_hot_value": "热度:1494",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 1,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
-      "url": "https://juejin.cn/post/7714541774019067930",
-      "last_hot_value": "热度:1305",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
+      "url": "https://juejin.cn/post/7718358221707460635",
+      "last_hot_value": "热度:378",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 2,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
-      "url": "https://juejin.cn/post/7714586518954033192",
-      "last_hot_value": "热度:711",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "Android 17 QPR2 解读，看下谷歌还有什么花活",
+      "url": "https://juejin.cn/post/7718207197440507913",
+      "last_hot_value": "热度:261",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 3,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
-      "url": "https://juejin.cn/post/7714193142933340198",
-      "last_hot_value": "热度:648",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
+      "url": "https://juejin.cn/post/7718670531814506506",
+      "last_hot_value": "热度:225",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 4,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "我把项目里的 Zustand 全删了：代码量减半，Bug 少了，性能还起飞了",
-      "url": "https://juejin.cn/post/7713952547741384747",
-      "last_hot_value": "热度:369",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "Anthropic 的工程师如何把想法做成 AI 智能体",
+      "url": "https://juejin.cn/post/7717897013388525577",
+      "last_hot_value": "热度:189",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 5,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Redis中的10种高级用法，直接起飞",
-      "url": "https://juejin.cn/post/7714031904496451635",
-      "last_hot_value": "热度:360",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "折腾了好几个富文本编辑器后，我自己基于 Web Component 写了一个",
+      "url": "https://juejin.cn/post/7718271479658135615",
+      "last_hot_value": "热度:162",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 6,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "一段 Kotlin 协程代码，藏着 5 个问题：你能发现几个？",
-      "url": "https://juejin.cn/post/7714182610776178728",
-      "last_hot_value": "热度:306",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "Mac电脑 Orca 使用入门教程｜接入 DeepSeek Harness（DSH）",
+      "url": "https://juejin.cn/post/7718256356805279784",
+      "last_hot_value": "热度:162",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 7,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "我给我的诗写了个后台，顺手写了 一个组件库ew-solid-ui",
-      "url": "https://juejin.cn/post/7714067225170853942",
-      "last_hot_value": "热度:297",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）",
+      "url": "https://juejin.cn/post/7718018167830282274",
+      "last_hot_value": "热度:162",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "这 6 个 Gemini 命令，真给我用爽了",
-      "url": "https://juejin.cn/post/7713952547741138987",
-      "last_hot_value": "热度:252",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "从 0 到一键上线：Spring Boot + Vue3 + TS + Redis 轻量全栈实战",
+      "url": "https://juejin.cn/post/7718005494057091107",
+      "last_hot_value": "热度:153",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "一句话，DSH 就把架构图画好了，还能接着手改",
-      "url": "https://juejin.cn/post/7713781224360575012",
-      "last_hot_value": "热度:234",
-      "first_seen_at": "2026-12-03T10:56:51",
-      "last_seen_at": "2026-12-03T10:56:51",
-      "consecutive_count": 1,
+      "title": "AI 都能写代码了，我们真的还需要自己敲、还需要学那一大堆技术吗？",
+      "url": "https://juejin.cn/post/7718214018808774666",
+      "last_hot_value": "热度:144",
+      "first_seen_at": "2026-12-14T16:46:56",
+      "last_seen_at": "2026-12-14T16:47:51",
+      "consecutive_count": 2,
       "peak_rank": 10,
-      "is_new": true
+      "is_new": false
     }
   ]
 }

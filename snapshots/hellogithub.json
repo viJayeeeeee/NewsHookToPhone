@@ -1,55 +1,105 @@
 {
-  "update_time": "2026-12-03T10:57:01",
+  "update_time": "2026-12-14T16:48:00",
   "items": [
     {
       "title": "轻量易用的大模型强化学习框架",
       "url": "https://github.com/baidu-baige/LoongSage",
-      "last_hot_value": "1208",
-      "first_seen_at": "2026-12-03T10:57:01",
-      "last_seen_at": "2026-12-03T10:57:01",
+      "last_hot_value": "3005",
+      "first_seen_at": "2026-12-14T16:48:00",
+      "last_seen_at": "2026-12-14T16:48:00",
       "consecutive_count": 1,
       "peak_rank": 1,
       "is_new": true
     },
     {
+      "title": "集成 AI 助手的远程连接工具",
+      "url": "https://github.com/t8y2/motty",
+      "last_hot_value": "4062",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
+      "peak_rank": 2,
+      "is_new": false
+    },
+    {
       "title": "GitHub 界面汉化与增强插件",
       "url": "https://github.com/setube/github-chinese",
-      "last_hot_value": "1808",
-      "first_seen_at": "2026-12-03T10:57:01",
-      "last_seen_at": "2026-12-03T10:57:01",
+      "last_hot_value": "4673",
+      "first_seen_at": "2026-12-14T16:48:00",
+      "last_seen_at": "2026-12-14T16:48:00",
       "consecutive_count": 1,
+      "peak_rank": 3,
+      "is_new": true
+    },
+    {
+      "title": "Arc 风格的 Markdown 编辑器",
+      "url": "https://github.com/Ciao1019/ArcMD",
+      "last_hot_value": "3490",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
       "peak_rank": 4,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "一套键鼠操控多台 Mac 和 PC",
-      "url": "https://github.com/oinkvm/oink",
-      "last_hot_value": "755",
-      "first_seen_at": "2026-12-03T10:57:01",
-      "last_seen_at": "2026-12-03T10:57:01",
-      "consecutive_count": 1,
+      "title": "可拖动时间轴的中国历史地图",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "last_hot_value": "9598",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
+      "peak_rank": 5,
+      "is_new": false
+    },
+    {
+      "title": "拖一下就能转换格式的工具",
+      "url": "https://github.com/KnifeLemon/Filee",
+      "last_hot_value": "6714",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
+      "peak_rank": 6,
+      "is_new": false
+    },
+    {
+      "title": "免费开源的截图和录屏工具",
+      "url": "https://github.com/mg-chao/snow-shot",
+      "last_hot_value": "2470",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
+      "peak_rank": 7,
+      "is_new": false
+    },
+    {
+      "title": "《高性价比人生指南》",
+      "url": "https://github.com/eternity4719/HowToLiveBetter",
+      "last_hot_value": "9686",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
       "peak_rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "纯 Go 的跨平台桌面开发框架",
-      "url": "https://github.com/egoist/mygo",
-      "last_hot_value": "737",
-      "first_seen_at": "2026-12-03T10:57:01",
-      "last_seen_at": "2026-12-03T10:57:01",
-      "consecutive_count": 1,
+      "title": "让 AI 帮你做产品宣传片",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "last_hot_value": "2458",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "用 AI 绘制整套的动态图标",
-      "url": "https://github.com/kubai087/kubai-icons",
-      "last_hot_value": "672",
-      "first_seen_at": "2026-12-03T10:57:01",
-      "last_seen_at": "2026-12-03T10:57:01",
-      "consecutive_count": 1,
+      "title": "把课本变成会讲解的互动网页",
+      "url": "https://github.com/DozenTwelve/Papermorph",
+      "last_hot_value": "3554",
+      "first_seen_at": "2026-12-14T16:47:05",
+      "last_seen_at": "2026-12-14T16:48:00",
+      "consecutive_count": 2,
       "peak_rank": 10,
-      "is_new": true
+      "is_new": false
     }
   ]
 }

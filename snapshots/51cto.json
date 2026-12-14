@@ -1,105 +1,105 @@
 {
-  "update_time": "2026-12-03T10:56:54",
+  "update_time": "2026-12-14T16:47:54",
   "items": [
     {
-      "title": "HarmonyOS 7 本地密码保险箱，保存同一句口令为何得到两份密文",
-      "url": "https://ost.51cto.com/posts/65685",
+      "title": "HarmonyOS 7 空间音频「声屿」：闭上眼，声音有方向",
+      "url": "https://ost.51cto.com/posts/66635",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 1,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "HarmonyOS 7 图像编辑实战：用 effectKit 滤镜链、drawing 离屏真水印与 ImagePacker 搭建像素级导出工坊",
-      "url": "https://ost.51cto.com/posts/65683",
+      "title": "HarmonyOS 7 碰一碰：碰一下，交换一张名片",
+      "url": "https://ost.51cto.com/posts/66634",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 2,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "1800 多位科学家怎么用 ChatGPT 做研究",
-      "url": "https://www.51cto.com/article/862886.html",
+      "title": "小红书开源 RedRSI-RL：多 Agent 自进化优化后训练 Infra，吞吐最高提升 3.18×，冷重启开销降 98.5%",
+      "url": "https://www.51cto.com/article/863840.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 3,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "Google开源CellGemma：基于Gemma 4 E4B，把百万级虚拟筛选塞进单张工作站GPU",
-      "url": "https://www.51cto.com/article/862884.html",
+      "title": "基于 DDD 构建 Agent 架构设计",
+      "url": "https://www.51cto.com/article/863831.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 4,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路",
-      "url": "https://server.51cto.com/article/862879.html",
+      "title": "OpenAI百年难题证明把泰斗看懵了！10位数学名家逐篇拆解：纯属疯狂",
+      "url": "https://www.51cto.com/article/863832.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 5,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "OpenAI主动助手dots向全球Plus用户开放",
-      "url": "https://www.51cto.com/article/862878.html",
+      "title": "AI已在机器学习前沿做出专家认可的新发现！伯克利全面检验：几乎全面超越人类最佳方法",
+      "url": "https://www.51cto.com/article/863816.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 6,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "不训练、不用梯度：首个靠改写自身权重自我升级的机器人",
-      "url": "https://www.51cto.com/article/862877.html",
+      "title": "迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？",
+      "url": "https://www.51cto.com/article/863815.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 7,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "研究者离职后公开信爆火：Anthropic又当又立，并不能让世界变得更好",
-      "url": "https://www.51cto.com/article/862873.html",
+      "title": "硅谷新贵备战AI末日！A/幕僚长靶场练枪，避难庄园预算高达1.4亿",
+      "url": "https://www.51cto.com/article/863814.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "缓存与队列：RabbitMQ 交换机选错了？四种类型 + 三大业务案例一次讲透",
-      "url": "https://www.51cto.com/article/862871.html",
+      "title": "哈佛权威认证！Claude审稿完胜人类，高薪专家被虐惨了",
+      "url": "https://www.51cto.com/article/863813.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
-      "url": "https://www.51cto.com/article/862870.html",
+      "title": "200多名密码学者发联名信！要求OpenAI与Anthropic放开密码研究",
+      "url": "https://www.51cto.com/article/863812.html",
       "last_hot_value": "",
-      "first_seen_at": "2026-12-03T10:56:54",
-      "last_seen_at": "2026-12-03T10:56:54",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:46:59",
+      "last_seen_at": "2026-12-14T16:47:54",
+      "consecutive_count": 2,
       "peak_rank": 10,
-      "is_new": true
+      "is_new": false
     }
   ]
 }

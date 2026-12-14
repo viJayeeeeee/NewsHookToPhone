@@ -1,55 +1,105 @@
 {
-  "update_time": "2026-12-03T10:57:02",
+  "update_time": "2026-12-14T16:48:01",
   "items": [
     {
-      "title": "阿里云 CDT 1G 硬盘 部署极简版 Debian 13 全流程与环境修复教程",
-      "url": "https://www.nodeseek.com/post-911781-1",
-      "last_hot_value": "查看:16154 回复:83",
-      "first_seen_at": "2026-12-03T10:57:02",
-      "last_seen_at": "2026-12-03T10:57:02",
-      "consecutive_count": 1,
+      "title": "[小白入门科普] 服务器行业黑话大全 持续更新中.......",
+      "url": "https://www.nodeseek.com/post-1033-1",
+      "last_hot_value": "查看:309460 回复:3514",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 1,
+      "is_new": false
+    },
+    {
+      "title": "【原创调优脚本】Tcpfit — 单线程 186 → 401 Mbps，动态 TCP 调优，优化线路机器通用一键开源脚本",
+      "url": "https://www.nodeseek.com/post-865242-1",
+      "last_hot_value": "查看:68615 回复:392",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
       "peak_rank": 2,
-      "is_new": true
-    },
-    {
-      "title": "『更新，NFD2.0』 telegram私聊机器人，创建只需一分钟！替代Livegram Bot",
-      "url": "https://www.nodeseek.com/post-286885-1",
-      "last_hot_value": "查看:267883 回复:518",
-      "first_seen_at": "2026-12-03T10:57:02",
-      "last_seen_at": "2026-12-03T10:57:02",
-      "consecutive_count": 1,
-      "peak_rank": 6,
-      "is_new": true
-    },
-    {
-      "title": "【原创首发】参考级测评脚本——硬件质量体检脚本bash <(curl -Ls Hardware.Check.Place)",
-      "url": "https://www.nodeseek.com/post-584268-1",
-      "last_hot_value": "查看:39576 回复:213",
-      "first_seen_at": "2026-12-03T10:57:02",
-      "last_seen_at": "2026-12-03T10:57:02",
-      "consecutive_count": 1,
-      "peak_rank": 7,
-      "is_new": true
+      "is_new": false
     },
     {
       "title": "【教程】阿里云CDT/ECS月均5元低成本开通，无需开通OSS，非抢占式实例",
       "url": "https://www.nodeseek.com/post-995502-1",
-      "last_hot_value": "查看:18944 回复:160",
-      "first_seen_at": "2026-12-03T10:57:02",
-      "last_seen_at": "2026-12-03T10:57:02",
+      "last_hot_value": "查看:24932 回复:195",
+      "first_seen_at": "2026-12-14T16:48:01",
+      "last_seen_at": "2026-12-14T16:48:01",
       "consecutive_count": 1,
-      "peak_rank": 8,
+      "peak_rank": 3,
       "is_new": true
     },
     {
-      "title": "【补档】使用阿里云CDT 享受每月200G/4元高速流量",
-      "url": "https://www.nodeseek.com/post-572284-1",
-      "last_hot_value": "查看:116054 回复:257",
-      "first_seen_at": "2026-12-03T10:57:02",
-      "last_seen_at": "2026-12-03T10:57:02",
-      "consecutive_count": 1,
+      "title": "从 WindTerm 到 NyaTerm：做一款用起来不烧心的终端",
+      "url": "https://www.nodeseek.com/post-1016739-1",
+      "last_hot_value": "查看:3311 回复:55",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 4,
+      "is_new": false
+    },
+    {
+      "title": "【比“史上最强”更强】满屏讨论dd gcp居然没有人提到我的脚本😭",
+      "url": "https://www.nodeseek.com/post-116193-1",
+      "last_hot_value": "查看:37510 回复:257",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 5,
+      "is_new": false
+    },
+    {
+      "title": "【合集】常用VPS脚本",
+      "url": "https://www.nodeseek.com/post-183694-1",
+      "last_hot_value": "查看:315924 回复:2562",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 6,
+      "is_new": false
+    },
+    {
+      "title": "Antigravity：好、坏、丑",
+      "url": "https://www.nodeseek.com/post-1074035-1",
+      "last_hot_value": "查看:5673 回复:56",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 7,
+      "is_new": false
+    },
+    {
+      "title": "nodeimage.com 正式版发布！附带论坛内自动上传图片脚本",
+      "url": "https://www.nodeseek.com/post-387328-1",
+      "last_hot_value": "查看:842703 回复:1219",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 8,
+      "is_new": false
+    },
+    {
+      "title": "nametra.de NS官方米表开启公测，欢迎大家试用体验！",
+      "url": "https://www.nodeseek.com/post-373751-1",
+      "last_hot_value": "查看:366271 回复:560",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "title": "[开源分享] claudette: 远程当本地跑！远程claude code最新解决方案",
+      "url": "https://www.nodeseek.com/post-1058070-1",
+      "last_hot_value": "查看:3666 回复:45",
+      "first_seen_at": "2026-12-14T16:47:07",
+      "last_seen_at": "2026-12-14T16:48:01",
+      "consecutive_count": 2,
+      "peak_rank": 10,
+      "is_new": false
     }
   ]
 }

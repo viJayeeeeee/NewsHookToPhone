@@ -1,105 +1,105 @@
 {
-  "update_time": "2026-12-03T10:56:39",
+  "update_time": "2026-12-14T16:47:35",
   "items": [
     {
-      "title": "安徽省合肥市肥东县气象台发布大雾黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/34012241600000_20261203183838.html",
+      "title": "湖南省湘西土家族苗族自治州吉首市气象台发布道路结冰黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/43310141600000_20261215001120.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 1,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "安徽省宣城市泾县气象台发布大雾黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/34182341600000_20261203183820.html",
+      "title": "湖南省张家界市慈利县气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/43082141600000_20261215001113.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 2,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "黑龙江省鹤岗市绥滨县气象台发布道路冰雪黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/23042241600000_20261203180604.html",
+      "title": "青海省海南藏族自治州同德县发布道路结冰黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/63252241600000_20261215001000.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 3,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "云南省玉溪市易门县气象台发布霜冻蓝色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/53042541600000_20261203182858.html",
-      "last_hot_value": "蓝色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "title": "湖北省武汉市新洲区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011741600000_20261215000933.html",
+      "last_hot_value": "黄色",
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 4,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "黑龙江省大庆市林甸县气象台发布道路冰雪黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/23062341600000_20261203181632.html",
+      "title": "湖北省武汉市黄陂区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011641600000_20261215000930.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 5,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "贵州省铜仁市玉屏侗族自治县气象台发布大风蓝色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/52062241600000_20261203182406.html",
-      "last_hot_value": "蓝色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "title": "湖北省武汉市江夏区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011541600000_20261215000927.html",
+      "last_hot_value": "黄色",
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 6,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "辽宁省葫芦岛市绥中县气象台发布大风蓝色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/21142141600000_20261203181700.html",
-      "last_hot_value": "蓝色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "title": "湖北省武汉市蔡甸区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011441600000_20261215000924.html",
+      "last_hot_value": "黄色",
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 7,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "江西省新余市渝水区气象台发布大雾黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/36050241600000_20261203181837.html",
+      "title": "湖北省武汉市武汉经济技术开发区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011341600000_20261215000921.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 8,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "黑龙江省齐哈尔市依安县气象台发布道路冰雪黄色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/23022341600000_20261203181044.html",
+      "title": "湖北省武汉市东西湖区气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42011241600000_20261215000918.html",
       "last_hot_value": "黄色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 9,
-      "is_new": true
+      "is_new": false
     },
     {
-      "title": "辽宁省葫芦岛市气象台发布大风蓝色预警信号",
-      "url": "https://www.nmc.cn/publish/alarm/21140041600000_20261203181000.html",
-      "last_hot_value": "蓝色",
-      "first_seen_at": "2026-12-03T10:56:39",
-      "last_seen_at": "2026-12-03T10:56:39",
-      "consecutive_count": 1,
+      "title": "湖北省武汉市气象台发布暴雪黄色预警信号",
+      "url": "https://www.nmc.cn/publish/alarm/42010041600000_20261215000916.html",
+      "last_hot_value": "黄色",
+      "first_seen_at": "2026-12-14T16:45:08",
+      "last_seen_at": "2026-12-14T16:47:35",
+      "consecutive_count": 4,
       "peak_rank": 10,
-      "is_new": true
+      "is_new": false
     }
   ]
 }
